@@ -1,0 +1,169 @@
+US:New York City|Los Angeles|Chicago|Houston|Miami|Washington|San Francisco|Seattle|Boston|Denver|Las Vegas|Atlanta|Dallas|Philadelphia|Minneapolis|Phoenix|New Orleans|Detroit
+CA:Toronto|Vancouver|Montreal|Ottawa
+MX:Mexico City|Guadalajara|Monterrey|Cancun|Tijuana|Acapulco de Juarez
+GT:Guatemala City
+HN:Tegucigalpa
+SV:San Salvador
+NI:Managua
+CR:San Jose
+PA:Panama City
+CU:Havana
+JM:Kingston
+HT:Port-au-Prince
+DO:Santo Domingo
+PR:San Juan
+BS:Nassau
+TT:Port of Spain
+BR:Rio de Janeiro|Sao Paulo|Brasilia|Manaus|Salvador|Recife|Porto Alegre
+AR:Buenos Aires|Cordoba
+CL:Santiago
+PE:Lima|Cusco
+CO:Bogota|Medellin|Cartagena
+VE:Caracas
+EC:Quito|Guayaquil
+BO:La Paz
+UY:Montevideo
+PY:Asuncion
+GB:London|Manchester|Liverpool|Edinburgh|Belfast|Cardiff|Glasgow|Birmingham
+IE:Dublin|Cork
+DK:Copenhagen
+SE:Stockholm|Gothenburg
+FI:Helsinki
+NO:Oslo|Bergen
+IS:Reykjavik
+LV:Riga
+LT:Vilnius
+EE:Tallinn
+FR:Paris|Lyon|Marseille|Nice|Bordeaux
+DE:Berlin|Hamburg|Munich|Frankfurt am Main|Koln
+NL:Amsterdam|Rotterdam
+BE:Brussels
+PL:Warsaw|Krakow
+CZ:Prague
+AT:Vienna
+HU:Budapest
+CH:Zurich|Geneva
+SK:Bratislava
+LU:Luxembourg
+ES:Madrid|Barcelona|Sevilla|Valencia|Bilbao
+IT:Rome|Venice|Milan|Naples|Florence|Palermo
+PT:Lisbon|Porto
+GR:Athens|Thessaloniki
+AL:Tirana
+BA:Sarajevo
+HR:Zagreb|Dubrovnik
+RS:Belgrade
+SI:Ljubljana
+RU:Moscow|Saint Petersburg|Kazan|Sochi|Volgograd|Nizhniy Novgorod|Novosibirsk|Vladivostok
+UA:Kyiv|Odesa|Lviv|Kharkiv
+BY:Minsk
+MD:Chisinau
+RO:Bucharest|Cluj-Napoca
+BG:Sofia|Varna
+MA:Rabat|Casablanca|Marrakesh|Tangier|Fes
+DZ:Algiers|Oran
+EG:Cairo|Alexandria|Luxor|Aswan|Suez
+LY:Tripoli|Benghazi
+TN:Tunis
+SD:Khartoum
+NG:Lagos|Abuja|Kano
+GN:Conakry
+ML:Bamako
+CI:Abidjan
+GH:Accra
+SN:Dakar
+CM:Yaounde|Douala
+CD:Kinshasa
+CG:Brazzaville
+NE:Niamey
+TD:N'Djamena
+SL:Freetown
+LR:Monrovia
+BF:Ouagadougou
+GA:Libreville
+ZA:Cape Town|Johannesburg|Durban|Pretoria
+KE:Nairobi|Mombasa
+ET:Addis Ababa
+TZ:Dar es Salaam
+UG:Kampala
+AO:Luanda
+NA:Windhoek
+SO:Mogadishu
+ZM:Lusaka
+ZW:Harare
+MZ:Maputo
+RW:Kigali
+BW:Gaborone
+MG:Antananarivo
+SS:Juba
+TR:Istanbul|Ankara
+IR:Tehran
+AE:Dubai|Abu Dhabi
+SA:Riyadh|Makkah|Jeddah
+IQ:Baghdad
+IL:Jerusalem|Tel Aviv
+JO:Amman
+LB:Beirut
+QA:Doha
+SY:Damascus
+OM:Muscat
+UZ:Tashkent
+KZ:Almaty|Astana
+GE:Tbilisi
+AZ:Baku
+AM:Yerevan
+IN:New Delhi|Mumbai|Bengaluru|Chennai|Kolkata|Hyderabad|Ahmedabad|Jaipur|Agra|Varanasi|Pune|Kochi
+PK:Karachi|Islamabad|Lahore
+BD:Dhaka|Chattogram
+NP:Kathmandu
+AF:Kabul
+LK:Colombo
+BT:Thimphu
+MV:Male
+CN:Beijing|Shanghai|Shenzhen|Guangzhou|Wuhan|Chengdu|Chongqing|Xi'an|Nanjing|Hangzhou
+HK:Hong Kong
+JP:Tokyo|Osaka|Kyoto|Sapporo|Hiroshima
+KR:Seoul|Busan
+KP:Pyongyang
+MN:Ulan Bator
+TW:Taipei
+TH:Bangkok|Chiang Mai|Phuket
+ID:Jakarta|Surabaya|Medan|Denpasar|Yogyakarta
+MY:Kuala Lumpur
+SG:Singapore
+PH:Manila|Cebu City|Davao
+VN:Hanoi|Ho Chi Minh City|Da Nang
+KH:Phnom Penh
+MM:Yangon|Nay Pyi Taw
+LA:Vientiane
+TL:Dili
+AU:Sydney|Melbourne|Perth|Brisbane|Canberra|Darwin|Adelaide|Hobart|Cairns
+NZ:Auckland|Wellington|Christchurch
+PG:Port Moresby
+FJ:Suva
+WS:Apia
+PF:Papeete
+NC:Noumea
+SB:Honiara
+# medium
+US:Oklahoma City|Charlotte|Nashville|Pittsburgh|Portland|Salt Lake City|Anchorage|Honolulu|Kansas City|San Diego|Austin|St. Louis|Baltimore|Tampa|Orlando|San Antonio|Memphis|Milwaukee|Indianapolis|Cleveland|Cincinnati|Buffalo|Omaha|Jacksonville|Sacramento|Albuquerque|El Paso|Raleigh|Tucson
+CA:Calgary|Winnipeg|Quebec|Edmonton|Victoria
+GL:Nuuk
+IS:Akureyri
+NO:Tromso
+IT:Turin|Bologna
+ES:Malaga|Zaragoza
+FR:Toulouse|Strasbourg
+DE:Stuttgart|Leipzig|Dresden
+RU:Irkutsk|Yakutsk|Yekaterinburg
+AU:Alice Springs
+NZ:Queenstown
+BR:Belem|Fortaleza
+PS:Ramallah|Gaza
+EH:Laayoune
+# hard
+US:Duluth|Fargo|Spokane|Amarillo|Green Bay|Boise|Rapid City|Little Rock|Burlington@VT|Providence|Bangor|Montpelier|Cheyenne|Bismarck|Portland@ME|Juneau|Fairbanks|Santa Fe|Sioux Falls|Billings|Reno|Madison|Savannah|Baton Rouge|Tulsa|Knoxville|Wichita|Des Moines|Bozeman
+CA:Saskatoon|Thunder Bay|Halifax|Yellowknife|Whitehorse|Iqaluit|Regina|Fredericton|St. John's|Charlottetown
+TK:Atafu Village
+MS:Brades
+IN:Guwahati

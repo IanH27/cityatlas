@@ -1,0 +1,16 @@
+CityAtlas geographic data
+
+City coordinates and populations © GeoNames contributors, CC BY 4.0.
+https://www.geonames.org/ and https://creativecommons.org/licenses/by/4.0/
+CityAtlas selects, groups and formats these records. Wikidata references are CC0.
+Natural Earth 1:10m base map, public domain. https://www.naturalearthdata.com/
+
+Supplementary detailed shoreline cells © Paul Wessel and Walter H. F. Smith.
+University of Hawaiʻi and NOAA. GSHHG 2.3.7, LGPL 3.0 or later.
+https://www.soest.hawaii.edu/pwessel/gshhg/
+See shoreline-license.txt, lgpl.txt and gpl.txt alongside this file.
+The separately distributed geo/shore.bin contains land, lakes and islands clipped
+to half-degree cells at selected coasts, with Natural Earth land border lines.
+Rebuild source and grid selection are in shore-source.zip in this directory.
+Unmodified upstream source for those cells is available at
+https://github.com/GenericMappingTools/gshhg-gmt/releases/download/2.3.7/gshhg-shp-2.3.7.zip

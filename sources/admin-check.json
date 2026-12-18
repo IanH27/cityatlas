@@ -1,0 +1,282 @@
+{
+ "BR": {
+  "boundaryID": "BRA-ADM0-88855331",
+  "boundaryLicense": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+  "boundarySource": "Instituto Brasileiro de Geografia e Estat\u00edstica (IBGE)",
+  "boundaryYearRepresented": "2020",
+  "checks": {
+   "3405870": true
+  },
+  "hash": "96b751a822873e531bcb3313f444bc8fc0935e682a5792a3e0e14201211527d2",
+  "licenseSource": "https://data.humdata.org/dataset/brazil-administrative-level-0-boundaries",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BRA/ADM0/geoBoundaries-BRA-ADM0.geojson"
+ },
+ "CD": {
+  "boundaryID": "COD-ADM0-95928705",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryYearRepresented": "2017",
+  "checks": {
+   "214974": true,
+   "216281": true
+  },
+  "hash": "275f63807d654a4bbe153b34ad422268f45e5b7ed577b61724a2ada6ba81bf3d",
+  "licenseSource": "https://www.openstreetmap.org/copyright",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COD/ADM0/geoBoundaries-COD-ADM0.geojson"
+ },
+ "CO": {
+  "boundaryID": "COL-ADM0-68469763",
+  "boundaryLicense": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+  "boundarySource": "Geoboundaries, Wikimedia",
+  "boundaryYearRepresented": "2022",
+  "checks": {
+   "3676623": true
+  },
+  "hash": "568f74dd4f689705478f628616c705708aaaf54718e2c1db394aaabf1f8b9bc7",
+  "licenseSource": "https://commons.wikimedia.org/wiki/File:Colombia_disputed_w1_countrymap.svg",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COL/ADM0/geoBoundaries-COL-ADM0.geojson"
+ },
+ "EC": {
+  "boundaryID": "ECU-ADM0-53374128",
+  "boundaryLicense": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+  "boundarySource": "geoBoundaries, Wikimedia Commons",
+  "boundaryYearRepresented": "2011",
+  "checks": {
+   "3657509": true
+  },
+  "hash": "7f00cd4eb43671bff9c26c3c278ca9c1f99fc6d916199fad4f80b40f746c3e1e",
+  "licenseSource": "https://commons.wikimedia.org/wiki/File:Cantones_de_Ecuador.png",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ECU/ADM0/geoBoundaries-ECU-ADM0.geojson"
+ },
+ "EE": {
+  "boundaryID": "EST-ADM0-40556521",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryYearRepresented": "2017",
+  "checks": {
+   "590031": true
+  },
+  "hash": "56f80abc30e0992e594273602069518e7f99d7a1087763191090fc692bc02909",
+  "licenseSource": "https://www.openstreetmap.org/copyright",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/EST/ADM0/geoBoundaries-EST-ADM0.geojson"
+ },
+ "EH": {
+  "boundaryID": "MAR-ADM0-5654995",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryYearRepresented": "2017",
+  "checks": {
+   "2462881": true,
+   "2463447": true
+  },
+  "hash": "8561bda2cc8b28161f60ddaf184c43e423e077b3af5a2e37e40d5e0643c0caa9",
+  "licenseSource": "https://www.openstreetmap.org/copyright",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MAR/ADM0/geoBoundaries-MAR-ADM0.geojson"
+ },
+ "FJ": {
+  "boundaryID": "FJI-ADM0-17002246",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "boundarySource": "geoBoundaries, OpenStreetMap",
+  "boundaryYearRepresented": "2017",
+  "checks": {
+   "2198148": true
+  },
+  "hash": "156d40541f0a69fac53271d3df455ee8f407fe3eaf727d313f5c43b89ad405e2",
+  "licenseSource": "https://www.openstreetmap.org/copyright",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/FJI/ADM0/geoBoundaries-FJI-ADM0.geojson"
+ },
+ "GI": {
+  "boundaryID": "GIB-ADM0-6346334",
+  "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "boundarySource": "raster2polygon from Sentinel-2 10m Land Cover where Image Year = 2021 / exclude gridcode = 1 (water) / dissolve / erase adm0 overlap / processed by IMB",
+  "boundaryYearRepresented": "2021",
+  "checks": {
+   "2411585": true
+  },
+  "hash": "a082a18cafbd2af3d0c0ca906a47d10e50724634bcb7bb4666605a33a05fec66",
+  "licenseSource": "https://sentinel.esa.int/documents/247904/690755/Sentinel_Data_Legal_Notice",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GIB/ADM0/geoBoundaries-GIB-ADM0.geojson"
+ },
+ "GP": {
+  "boundaryID": "GLP-ADM0-43335349",
+  "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "boundarySource": "raster2polygon from Sentinel-2 10m Land Cover where Image Year = 2021 / exclude gridcode = 1 (water) / dissolve / processed by IMB",
+  "boundaryYearRepresented": "2021",
+  "checks": {
+   "3579732": true
+  },
+  "hash": "9ec21c8ffca7527706811f4d93ebf51de80198b5575fcbd08c195bd76176bdfd",
+  "licenseSource": "https://sentinel.esa.int/documents/247904/690755/Sentinel_Data_Legal_Notice",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GLP/ADM0/geoBoundaries-GLP-ADM0.geojson"
+ },
+ "GQ": {
+  "boundaryID": "GNQ-ADM0-36962785",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryYearRepresented": "2016",
+  "checks": {
+   "2309527": true
+  },
+  "hash": "fc85a7878fe0bfea6533b29b78eb55edeec074f313ecd1d77c3b4f4c9b93db08",
+  "licenseSource": "https://www.openstreetmap.org/copyright",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GNQ/ADM0/geoBoundaries-GNQ-ADM0.geojson"
+ },
+ "ID": {
+  "boundaryID": "IDN-ADM0-11942859",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryYearRepresented": "2017",
+  "checks": {
+   "1624041": true
+  },
+  "hash": "e8e122b791832676b9e2f3a0c631686f5caf47926d69709514d5da09c94c91d4",
+  "licenseSource": "https://www.openstreetmap.org/copyright",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IDN/ADM0/geoBoundaries-IDN-ADM0.geojson"
+ },
+ "KI": {
+  "boundaryID": "KIR-ADM0-77750713",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryYearRepresented": "2017",
+  "checks": {
+   "2110257": true
+  },
+  "hash": "f60f021c1c957bdd46b1f90ab545db1659062e334ae3e7578e25850fbcf8b033",
+  "licenseSource": "https://www.openstreetmap.org/copyright",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/KIR/ADM0/geoBoundaries-KIR-ADM0.geojson"
+ },
+ "MH": {
+  "boundaryID": "MHL-ADM0-89087692",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryYearRepresented": "2017",
+  "checks": {
+   "7304467": true
+  },
+  "hash": "63a686bbb1678ad07f225e87504e2326a43c266a182c2453fc67b82113c52c9d",
+  "licenseSource": "https://www.openstreetmap.org/copyright",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MHL/ADM0/geoBoundaries-MHL-ADM0.geojson"
+ },
+ "MR": {
+  "boundaryID": "MRT-ADM0-45414712",
+  "boundaryLicense": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+  "boundarySource": "World Food Programme and OCHA",
+  "boundaryYearRepresented": "2020",
+  "checks": {
+   "2378736": true
+  },
+  "hash": "346eddb057aa4ef0e9cc0b15c3712ce50019215b35f5876144e5a4a1c0b9aff7",
+  "licenseSource": "https://data.humdata.org/dataset/mauritania-administrative-boundaries",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MRT/ADM0/geoBoundaries-MRT-ADM0.geojson"
+ },
+ "MY": {
+  "boundaryID": "MYS-ADM0-2036411",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "boundarySource": "Open Street Map",
+  "boundaryYearRepresented": "2017",
+  "checks": {
+   "1734199": true
+  },
+  "hash": "6578d928473a565be5110c4a01cbd08585d183db0e4a7ac7597cb574332622f8",
+  "licenseSource": "https://www.openstreetmap.org/copyright",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MYS/ADM0/geoBoundaries-MYS-ADM0.geojson"
+ },
+ "NR": {
+  "boundaryID": "NRU-ADM0-75428603",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryYearRepresented": "2017",
+  "checks": {
+   "7626461": true
+  },
+  "hash": "e71f3dd8b6081a1414d312b9543e991fdc66f2cc3b99897c6dcb73751ab27e56",
+  "licenseSource": "https://www.openstreetmap.org/copyright",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NRU/ADM0/geoBoundaries-NRU-ADM0.geojson"
+ },
+ "RU": {
+  "boundaryID": "RUS-ADM0-89588193",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "boundarySource": "geoBoundaries, OpenStreetMap",
+  "boundaryYearRepresented": "2017",
+  "checks": {
+   "569223": true
+  },
+  "hash": "d11308cba6fee26ea324ea299b1c407a9cee01ad38f1522aa05472deb2a8e8ed",
+  "licenseSource": "https://www.openstreetmap.org/copyright",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/RUS/ADM0/geoBoundaries-RUS-ADM0.geojson"
+ },
+ "SE": {
+  "boundaryID": "SWE-ADM0-32631220",
+  "boundaryLicense": "Open Government Licence v3.0",
+  "boundarySource": "Open Data Soft, World Food Programme",
+  "boundaryYearRepresented": "2019",
+  "checks": {
+   "2685750": true
+  },
+  "hash": "f0d762ecd0180d02b7493f0ef12df77d53504234703e850f4d47fb68aa2cfa42",
+  "licenseSource": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SWE/ADM0/geoBoundaries-SWE-ADM0.geojson"
+ },
+ "SJ": {
+  "boundaryID": "NOR-ADM0-63113933",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryYearRepresented": "2017",
+  "checks": {
+   "2729907": false
+  },
+  "hash": "e1091a2dcb703df63dae8cd70fc459613e7dacbbaf58323d108d95481c303126",
+  "licenseSource": "https://www.openstreetmap.org/copyright",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NOR/ADM0/geoBoundaries-NOR-ADM0.geojson"
+ },
+ "TK": {
+  "boundaryID": "TKL-ADM0-11190911",
+  "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "boundarySource": "raster 2 polygon from Sentinel-2 10m Land Cover where Image Year = 2022 / exclude gridcode = 1 (water) / dissolve",
+  "boundaryYearRepresented": "2022",
+  "checks": {
+   "7522183": true
+  },
+  "hash": "0dcddbf6a431b0c783a6e2777a78893578d9cc27ff62f2b6b0bed48d048e34e8",
+  "licenseSource": "https://livingatlas.arcgis.com/landcover/",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TKL/ADM0/geoBoundaries-TKL-ADM0.geojson"
+ },
+ "TV": {
+  "boundaryID": "TUV-ADM0-95523829",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryYearRepresented": "2017",
+  "checks": {
+   "2110394": true
+  },
+  "hash": "863d197e776f2e311aedf9c2db0525c5969ed893b8401363fc2bd1867bc2a7ee",
+  "licenseSource": "https://www.openstreetmap.org/copyright",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TUV/ADM0/geoBoundaries-TUV-ADM0.geojson"
+ },
+ "UA": {
+  "boundaryID": "UKR-ADM0-60985579",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryYearRepresented": "2017",
+  "checks": {
+   "693805": true,
+   "694423": true,
+   "710791": true
+  },
+  "hash": "a1d526d5d826c3b49acf9182daf1e8ce5f6d55e26380b30ce61b35e6b7027c09",
+  "licenseSource": "https://www.openstreetmap.org/copyright",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/UKR/ADM0/geoBoundaries-UKR-ADM0.geojson"
+ },
+ "VA": {
+  "boundaryID": "VAT-ADM0-52476719",
+  "boundaryLicense": "Public Domain",
+  "boundarySource": "geoBoundaries, Wikimedia Commons",
+  "boundaryYearRepresented": "2017",
+  "checks": {
+   "6691831": true
+  },
+  "hash": "b97f90956a9622f4ad40037d4ae5a426ed1c114e3b71883bfa2ba7ca818864ba",
+  "licenseSource": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Flag_map_of_Vatican_City.svg",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/VAT/ADM0/geoBoundaries-VAT-ADM0.geojson"
+ }
+}

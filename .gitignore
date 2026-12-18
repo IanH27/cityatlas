@@ -1,0 +1,14 @@
+node_modules/
+dist/
+screens/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.env*
+*.log
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+*.incoming
+/shoreline.zip

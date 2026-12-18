@@ -1,0 +1,5 @@
+{
+ "name":"CityAtlas — World Geography Game","short_name":"CityAtlas","description":"Learn world cities and challenge friends.",
+ "start_url":"./","id":"./","scope":"./","display":"standalone","theme_color":"#2464eb","background_color":"#f7f9fb",
+ "icons":[{"src":"./icon-192.png","sizes":"192x192","type":"image/png"},{"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]
+}

@@ -1,0 +1,9 @@
+* text=auto
+*.png binary
+*.bin binary
+*.zip binary
+# Raw third-party sources and license notices must retain their original bytes.
+sources/* -text -whitespace
+public/credits/shoreline-license.txt -text -whitespace
+public/credits/lgpl.txt -text whitespace=cr-at-eol
+docs/accuracy.csv -text whitespace=cr-at-eol
