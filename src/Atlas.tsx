@@ -83,14 +83,15 @@ function markers(
     later: Hit[] = []
   const pinpoint = r?.config.mode === 4
   const points = pinpoint && !results ? [] : cities
+  // Keep dense previews legible without dropping or moving any of the selected cities.
+  const previewRadius = cities.length > 200 ? 1.8 : cities.length > 75 ? 2.5 : 3.1
   for (const c of points) {
     const [x, y] = project(c, v, w)
     if (x < -10 || y < -10 || x > w + 10 || y > h + 10) continue
     const id = c.id,
       done = seen.get(id)
     if (home) {
-      if (o.area.length !== 2 && c.t > 1) continue
-      dot(g, x, y, 3.1, '#fff', '#1551b0', 1.1)
+      dot(g, x, y, previewRadius, '#fff', '#1551b0', previewRadius < 3 ? 0.8 : 1.1)
     } else if (results || done) {
       if (results && !done) continue
       const missed = !!(results && done?.misses)
