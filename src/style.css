@@ -972,6 +972,7 @@ td svg {
 .game .gameBar {
   display: grid;
   grid-template-columns: 1fr minmax(26%, auto) 1fr;
+  padding-block: 6px;
 }
 .gameArea,
 .metrics,
@@ -1021,7 +1022,7 @@ td svg {
   max-width: 38vw;
 }
 .target h1 {
-  font-size: clamp(25px, 2.2vw, 36px);
+  font-size: clamp(26px, 2.32vw, 38px);
   font-weight: 750;
   line-height: 1.12;
   text-wrap: balance;
@@ -1029,7 +1030,7 @@ td svg {
   letter-spacing: -0.032em;
 }
 .target h1 span {
-  font-size: 0.8em;
+  font-size: 0.88em;
   letter-spacing: -0.02em;
   color: var(--muted);
   font-weight: 480;

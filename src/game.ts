@@ -1,3 +1,4 @@
+import { covers, type Boundary } from './limits'
 import data from './data.json' with { type: 'json' }
 
 export type Point = { lon: number; lat: number }
@@ -46,7 +47,14 @@ export type RecordBook = {
 }
 export type Learn = { seen: number; pins: number; first: number; misses: number; needs: boolean }
 export type Stats = { books: Record<string, RecordBook>; learn: Record<number, Learn> }
-export type Answer = { id: number; misses: number; guess?: Point; km?: number; points?: number }
+export type Answer = {
+  id: number
+  misses: number
+  guess?: Point
+  km?: number
+  points?: number
+  bullseye?: boolean
+}
 export type Round = {
   config: Challenge
   ids: number[]
@@ -99,6 +107,15 @@ export function group(area: string, level: number) {
       ),
     )
   return cache.get(key)!
+}
+// Only add location hints when the displayed name is ambiguous in this playable set.
+export function cityLabel(city: City, pool: City[]) {
+  if (!city.label) return city.name
+  const matches = pool.filter((other) => other.id !== city.id && other.name === city.name)
+  if (!matches.length) return city.name
+  if (!matches.some((other) => other.cc === city.cc)) return city.name + ', ' + countries[city.cc]
+  // A state/province is sufficient for same-country namesakes.
+  return city.label.slice(0, -(countries[city.cc].length + 2))
 }
 // Stable Mulberry32 and Fisher-Yates over records sorted by numerical GeoNames ID.
 export function shuffled<T>(values: T[], s: number) {
@@ -240,7 +257,13 @@ export const accuracy = (r: Round) =>
     ? percent(score(r), r.answers.length * 1000)
     : percent(r.answers.length - wrong(r).length, r.answers.length + Number(!!r.errors.length))
 export const complete = (r: Round) => r.end && !(r.config.mode === 2 && wrong(r).length)
-export function answer(round: Round, stats: Stats, input: number | Point | 'next', elapsed: number) {
+export function answer(
+  round: Round,
+  stats: Stats,
+  input: number | Point | 'next',
+  elapsed: number,
+  boundary?: Boundary,
+) {
   if (round.end || !!round.pending !== (input === 'next')) return { round, stats }
   const r = { ...round, elapsed }
   const c = target(r),
@@ -254,7 +277,15 @@ export function answer(round: Round, stats: Stats, input: number | Point | 'next
     if (input !== 'next') {
       if (typeof input === 'number') return { round, stats }
       const d = km(input, c)
-      r.pending = { id, km: d, points: points(d), guess: input, misses: Number(d > 25) }
+      const bullseye = d < 1e-6 || (boundary?.id === id && covers(boundary, input))
+      r.pending = {
+        id,
+        km: d,
+        bullseye,
+        points: bullseye ? 1000 : points(d),
+        guess: input,
+        misses: Number(!bullseye && d > 25),
+      }
       return { round: r, stats }
     }
     r.answers = r.answers.concat(r.pending!)

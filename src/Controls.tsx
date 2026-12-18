@@ -41,6 +41,7 @@ import {
   modes,
   tips,
   group,
+  cityLabel,
   mastered,
   totalMastered,
   record,
@@ -263,7 +264,7 @@ export function Statistics({ s, config }: { s: Stats; config: Config }) {
     pool = group(c.area, c.level)
   const seen = pool.filter((x) => s.learn[x.id]).length
   const list = pool
-    .filter((x) => norm(x.label || x.name).includes(norm(q)))
+    .filter((x) => norm(cityLabel(x, pool)).includes(norm(q)))
     .sort(
       (a, b) =>
         (s.learn[b.id]?.misses || 0) - (s.learn[a.id]?.misses || 0) || a.name.localeCompare(b.name),
@@ -321,7 +322,7 @@ export function Statistics({ s, config }: { s: Stats; config: Config }) {
               const a = s.learn[x.id] || blankCity()
               return (
                 <tr key={x.id}>
-                  <td>{x.label || x.name}</td>
+                  <td>{cityLabel(x, pool)}</td>
                   <td>{a.misses}</td>
                   <td>{a.seen ? percent(a.first, a.seen) + '%' : '—'}</td>
                   <td>{a.first >= 3 ? <Medal /> : a.first + '/3'}</td>
@@ -419,8 +420,10 @@ export function Preferences({
           first try three times to master it. One clean answer clears it from review.
         </p>
         <p>
-          Pinpoint scores up to 1,000 points per guess, multiplied by exp(−distance in km / 250). Beyond
-          25 km the city goes into review. Pins do not earn marker mastery.
+          In Pinpoint, land inside the mapped city limits for a 1,000-point bullseye. The green outline
+          appears after your guess. Outside the outline or where no boundary is available, points
+          decrease with distance from the center. Miss by more than 25 km and the city goes into review.
+          Pins do not earn marker mastery.
         </p>
       </details>
       <details>
@@ -439,6 +442,12 @@ export function Preferences({
             Sources and licenses
           </a>
           .
+        </p>
+        <p>
+          Pinpoint boundaries © OpenStreetMap contributors and Overture Maps Foundation.{' '}
+          <a href="./credits/limits.txt" target="_blank" rel="noreferrer">
+            Data sources and ODbL license
+          </a>
         </p>
         <small>
           Dataset {version}. Generalized coastlines and boundaries may differ from city reference points.

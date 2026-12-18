@@ -3,6 +3,7 @@ import { select } from 'd3-selection'
 import { zoom, zoomIdentity, type D3ZoomEvent } from 'd3-zoom'
 import 'd3-transition'
 import { Expand, Minus, Plus, Shrink, Scan, RotateCcw, Globe2 } from 'lucide-react'
+import type { LimitState } from './limits'
 import { group, byId, regions, countries, type City, type Round, type Point } from './game'
 import { fit, project, hit, invert, type Hit, type View, type XY } from './geo'
 import { draw, loadEarth, regionAt, type Tile, type Land } from './earth'
@@ -16,6 +17,7 @@ type Options = {
   round?: Round
   feedback?: { id: number; good: boolean }
   labels?: boolean
+  limits?: LimitState
   onSelect?: (area: string) => void
   onGuess?: (id: number | Point) => void
 }
@@ -138,6 +140,24 @@ function markers(
     const answer = r.pending
     const [x, y] = project(byId[answer.id], v, w)
     const [a, b] = project(answer.guess!, v, w)
+    if (o.limits && typeof o.limits !== 'string' && o.limits.id === answer.id) {
+      // Reveal the scoring area only after the player commits the pin.
+      g.beginPath()
+      for (const ring of o.limits.rings) {
+        for (let i = 0; i < ring.length; i += 2) {
+          const [px, py] = project({ lon: ring[i] / 1e7, lat: ring[i + 1] / 1e7 }, v, w)
+          const wrapped = px + Math.round((x - px) / (360 * v.k)) * 360 * v.k
+          if (i === 0) g.moveTo(wrapped, py)
+          else g.lineTo(wrapped, py)
+        }
+        g.closePath()
+      }
+      g.fillStyle = '#11996333'
+      g.fill('evenodd')
+      g.lineWidth = 1.35
+      g.strokeStyle = dark ? '#55d4a5' : '#138156'
+      g.stroke()
+    }
     let end = x
     if (Math.abs(x - a) > 180 * v.k) end = x + Math.sign(a - x) * 360 * v.k
     g.strokeStyle = dark ? '#f2f7ff' : '#354a68'
@@ -292,6 +312,9 @@ export default function Atlas(props: Options) {
         dpr === Math.min(3, window.devicePixelRatio || 1)
       )
         return
+      // Pin feedback can change the header height. Keep the player's zoom and map center.
+      const keepPinView = w === host.clientWidth && !!h && latest.current.round?.config.mode === 4
+      const oldHeight = h
       w = host.clientWidth
       h = host.clientHeight
       if (!w || !h) return
@@ -308,7 +331,7 @@ export default function Atlas(props: Options) {
           : o.cities
       initial = fit(frame, w, h, home || (!o.results && area === '0'), w < 650 ? 38 : 68)
       behavior.scaleExtent([Math.min(initial.k, Math.min(w / 360, h / 190)), 2200])
-      move(initial, false)
+      move(keepPinView ? { ...view, y: view.y + (h - oldHeight) / 2 } : initial, false)
       dirty = true
       if (land) {
         cancelAnimationFrame(raf)
@@ -416,7 +439,7 @@ export default function Atlas(props: Options) {
         return
       }
       if (o.round?.config.mode === 4 && !o.results) {
-        if (o.round.pending) return
+        if (o.round.pending || typeof o.limits === 'string') return
         const guess = invert(pt, view)
         if (Math.abs(guess.lat) > 90) return
         const now = performance.now()
@@ -542,12 +565,12 @@ export default function Atlas(props: Options) {
           {tip.label}
         </div>
       )}
-      {(error || note || !loaded) && (
+      {(error || note || !loaded || typeof props.limits === 'string') && (
         <div className="mapNote">
-          {error ? (
+          {error || props.limits === 'error' ? (
             <button onClick={() => location.reload()}>Map download interrupted · Retry</button>
           ) : (
-            note || 'Loading atlas…'
+            note || (props.limits === 'loading' ? 'Loading city limits…' : 'Loading atlas…')
           )}
         </div>
       )}

@@ -1,0 +1,21 @@
+CityAtlas Pinpoint boundary data
+© OpenStreetMap contributors and Overture Maps Foundation
+https://www.openstreetmap.org/copyright
+https://docs.overturemaps.org/attribution/
+https://docs.overturemaps.org/guides/divisions/
+
+Adapted from Overture Maps Divisions, division_area, release 2026-12-16.0.
+Additional Divisions sources include geoBoundaries, Esri Community Maps
+contributors and Land Information New Zealand (LINZ), CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+
+The separate boundary database is available under the Open Database
+License (ODbL) 1.0. https://opendatacommons.org/licenses/odbl/1-0/
+Changes include selection and linkage to GeoNames identifiers, union of
+selected component areas, quantization and delta coding. Boundaries vary
+in definition by country. These educational data are not legal surveys.
+
+Download the full derivative database and mapping
+https://github.com/IanH27/cityatlas/tree/main/public/geo/limits
+https://github.com/IanH27/cityatlas/blob/main/scripts/limits.csv
+https://github.com/IanH27/cityatlas/blob/main/scripts/extract_limits.py

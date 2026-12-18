@@ -8,7 +8,7 @@ This report covers CityAtlas dataset 1a3d1dc914 from the 2026-12-17 snapshot. Se
 |---|---:|
 | Unique GeoNames IDs and unique coordinate pairs | 2142 |
 | Invalid positions or duplicate IDs | 0 |
-| Records with repeated normalized names, disambiguated in prompts | 59 |
+| Records with identical displayed names in the full catalogue | 54 |
 | Natural Earth populated-place comparisons | 2027 |
 | Wikidata comparisons including follow-up links | 2141 |
 | Records with no comparison | 0 |
@@ -25,7 +25,7 @@ A reviewed exception is still a source disagreement. This educational atlas cann
 
 ## How to read the checks
 
-1. Select each stable GeoNames populated-place ID once, require valid WGS84 ranges, nonnegative reported populations and unambiguous prompts. Zero means no positive population figure supplied. Reject duplicate positions and flag pairs within 1 km. Multiple cities with the same name use a country or state qualifier. Compare every point with Natural Earth map units and lakes. The offset is the haversine distance to the planar nearest boundary point, an approximate diagnostic.
+1. Select each stable GeoNames populated-place ID once, require valid WGS84 ranges, nonnegative reported populations and unambiguous prompts. Zero means no positive population figure supplied. Reject duplicate positions and flag pairs within 1 km. Prompts add a country or state only for identical displayed names in the same round. Accents, hyphens and spaces count. Compare every point with Natural Earth map units and lakes. The offset is the haversine distance to the planar nearest boundary point, an approximate diagnostic.
 2. Compare the GeoNames location to Natural Earth by GEONAMESID and Wikidata P625 by linked entity. For missing or suspicious links, use P1566 references and selected article or language labels. The CSV keeps the original join, including wrong links. A follow-up entity takes priority for comparison. Distances above 15 km trigger review. Comparisons can share upstream data. They are evidence of agreement, not survey verification.
 3. Check water flags against full GSHHG levels 1–4. Odd levels represent land. The high-zoom overlay replaces entire half-degree cells with measured shoreline geometry only where every selected city in that cell is on land. Natural Earth land borders are drawn on top. No point is snapped, buffered or jittered. At scales below 45 pixels per degree the base map remains generalized. Edges between sources can differ.
 4. Check residual locations against geoBoundaries gbOpen ADM0. An administrative polygon can extend into water. A positive intersection supports geographic assignment but cannot settle a shoreline discrepancy. The Morocco layer covers the two Western Sahara records. The Norway layer does not confirm the Svalbard location. No standalone layers were available for these two territory codes. The app follows GeoNames practice membership and Natural Earth de facto linework. In Crimea and Western Sahara these reflect different conventions.

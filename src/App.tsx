@@ -34,6 +34,7 @@ import {
   byId,
   countries,
   group,
+  cityLabel,
   areaName,
   challenge,
   fromLink,
@@ -66,6 +67,7 @@ import {
   Badges,
 } from './Controls'
 import Atlas from './Atlas'
+import { useLimits } from './useLimits'
 
 const init = load()
 let audio: AudioContext | undefined
@@ -110,7 +112,15 @@ export default function App() {
   const since = useRef(Date.now()),
     timeout = useRef(0),
     protectedSave = useRef(!!init.problem)
-  const active = page === 'round' && visible && !panel && !r?.pending
+  const targetCity = r && !r.end ? target(r) : undefined
+  const resp = r?.pending
+  const pin = r?.config.mode === 4
+  const limits = useLimits(pin && page === 'round' ? targetCity : undefined)
+  const loading = typeof limits === 'string'
+  const active = page === 'round' && visible && !panel && !resp && !loading
+  useEffect(() => {
+    if (pin && !loading) since.current = Date.now()
+  }, [pin, loading])
   const stamp = () => Math.max(0, Date.now() - since.current)
   useEffect(() => {
     document.documentElement.dataset.theme = p.dark ? 'dark' : 'light'
@@ -203,7 +213,8 @@ export default function App() {
   const citiesInRound = useMemo(() => r?.ids.map((id) => byId[id]) || [], [r?.ids])
   function guess(input: Point | number | 'next') {
     if (!r || panel || page !== 'round') return
-    const { round, stats } = answer(r, s, input, r.elapsed + (active ? stamp() : 0))
+    if (typeof limits === 'string') return
+    const { round, stats } = answer(r, s, input, r.elapsed + (active ? stamp() : 0), limits)
     if (round === r) return
     since.current = Date.now()
     set({ ...save, round, stats })
@@ -263,9 +274,6 @@ export default function App() {
     propose(isResult && r ? r.config : challenge(c, s))
     modal('share')
   }
-  const targetCity = r && !r.end ? target(r) : undefined
-  const resp = r?.pending
-  const pin = r?.config.mode === 4
   return (
     <>
       {notice && (
@@ -425,11 +433,12 @@ export default function App() {
             </div>
             <div className="target" aria-live="polite">
               <h1>
-                <span>{pin ? 'Pin' : 'Find'}</span> {targetCity.label || targetCity.name}
+                <span>{pin ? 'Pin' : 'Find'}</span> {cityLabel(targetCity, citiesInRound)}
               </h1>
               {resp ? (
                 <div className="pinFeedback">
-                  {formatDistance(resp.km!, p.miles)} · +{resp.points} pts{' '}
+                  {resp.bullseye ? 'Bullseye' : formatDistance(resp.km!, p.miles)} · +
+                  {resp.points!.toLocaleString('en')} pts{' '}
                   <button onClick={() => guess('next')}>
                     {r.answers.length + 1 === r.ids.length ? 'Finish' : 'Next'}
                     <ArrowRight />
@@ -439,7 +448,7 @@ export default function App() {
                 <small className="negative">
                   {r.errors.length >= 3
                     ? 'Look for the gold ring'
-                    : byId[r.errors.at(-1)!].name + ' · Try again'}
+                    : cityLabel(byId[r.errors.at(-1)!], citiesInRound) + ' · Try again'}
                 </small>
               ) : null}
             </div>
@@ -454,6 +463,7 @@ export default function App() {
             cities={citiesInRound}
             feedback={feedback}
             labels={p.labels}
+            limits={limits}
             onGuess={guess}
           />
         </main>
@@ -493,7 +503,7 @@ export default function App() {
                 </div>
                 <div>
                   <strong>{mistakes(r)}</strong>
-                  <small>{pin ? 'Over 25 km' : 'Mistakes'}</small>
+                  <small>{pin ? 'Missed' : 'Mistakes'}</small>
                 </div>
               </div>
               {r.newMasters.length > 0 && (
@@ -548,14 +558,14 @@ export default function App() {
             <div className="resultsMap">
               <Atlas results dark={p.dark} area={r.config.area} cities={citiesInRound} round={r} />
               <div className="legend">
-                <span>{pin ? 'Within 25 km' : 'First try'}</span>
-                <span>{pin ? 'Over 25 km' : 'Missed'}</span>
+                <span>{pin ? 'On target' : 'First try'}</span>
+                <span>Missed</span>
               </div>
               {wrong(r).length > 0 && (
                 <div className="missedList">
                   {wrong(r).map((a) => (
                     <span key={a.id}>
-                      {byId[a.id].label || byId[a.id].name}
+                      {cityLabel(byId[a.id], citiesInRound)}
                       {pin ? ' · ' + formatDistance(a.km!, p.miles) : ''}
                     </span>
                   ))}
